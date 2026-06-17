@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1781567621 source:c:\users\matheus nenenzinho\desktop\estudos\curso c\jogo da velha\main.c
+	<stdio.h>
+	<stdlib.h>
+	<locale.h>
+
